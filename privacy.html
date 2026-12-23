@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo Privacy Policy / Політика конфіденційності Solo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#en">English</a><a href="#uk">Українською</a></nav>
+<section id="en" lang="en">
+<h1>Solo: Privacy Policy</h1>
+<p>Effective date: 23 December 2026<br>
+Developer: JenkinsLab. Contact: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
+<h2>In short</h2>
+<p>Solo counts the time you practise a musical instrument. The sound from the microphone is analysed on the phone and is not recorded or sent anywhere. Nothing leaves the phone unless you use the teacher link or share something yourself. With the teacher link, your minutes, the names of your pieces and your name travel encrypted through the public service ntfy.sh. Solo has no account, no ads and no analytics, and the developer runs no server and receives none of your data.</p>
+<h2>The microphone</h2>
+<p>Solo uses the microphone during a practice session (also with the screen off, with a visible notification and a "Stop" button) and while the tuner screen is open. The signal is held in memory only long enough to be checked by a sound-recognition model (YAMNet, running on the phone) and a pitch detector. It is not written to a file and not sent over the network. Speech is not recognised or transcribed: talking is only detected as a type of sound so that it is not counted. The microphone also picks up other people and sounds in the room; they are analysed the same way and discarded.</p>
+<h2>What is stored on the phone</h2>
+<ul>
+  <li>Your settings, your name if you enter one, and the names of pieces you add.</li>
+  <li>Practice history (up to 3,000 sessions): start and end time, day, seconds counted and the piece.</li>
+  <li>If you use the teacher link: the pairing code, a random identifier of the phone, names of teachers, the students you follow (code, name, identifier) and the minutes received from them, identifiers of recent messages, and messages still waiting to be sent (dropped after 36 hours).</li>
+  <li>A weekly report picture or PDF you chose to share, written to the app's cache.</li>
+</ul>
+<p>This data is in the app's private storage and Android cloud backup is switched off for the app.</p>
+<h2>What leaves the phone</h2>
+<h3>Teacher link (only if you use it)</h3>
+<p>Nothing is sent until you create a code (student) or enter one (teacher or parent). After that the app connects over HTTPS to <strong>https://ntfy.sh</strong>, a public message service that is not run by the developer.</p>
+<table>
+<tr><th>Message</th><th>When it is sent</th><th>What it contains</th></tr>
+<tr><td>Follow request (teacher's phone)</td><td>when a code is entered, and again from time to time until the student answers</td><td>random phone identifier, the teacher's name if entered</td></tr>
+<tr><td>Minutes (student's phone)</td><td>after each session, when a teacher connects (the last 28 days), and when the student changes their name</td><td>random phone identifier, student's name if entered, and for each day and piece: the date, the piece name, seconds counted and the time the last such session ended</td></tr>
+<tr><td>Stop</td><td>when either side stops sharing or following</td><td>random phone identifier, name if entered</td></tr>
+</table>
+<p>A student's phone that has a code sends the minutes after each session even if nobody has entered the code yet. To receive messages the app asks ntfy.sh for the channel of your code: while the app is open, and about every 15 minutes in the background (also after a restart of the phone).</p>
+<p>No message contains audio, your location, contacts or an account.</p>
+<p><strong>Encryption.</strong> The content of every message is encrypted on your phone with AES-256-GCM. The key is derived from the code, and the code itself is not sent over the network. ntfy.sh and the developer cannot read the content. Anyone who has your code can read your messages and send messages in that channel, so give it only to people you trust.</p>
+<p><strong>What ntfy.sh can see.</strong> Your IP address, the request time, the channel name (derived from the code by hashing), the size of each encrypted message, and the app name and version. According to ntfy's privacy policy (https://docs.ntfy.sh/privacy/), messages are cached for 12 hours by default (server backups are kept up to 14 days), and server logs with IP addresses and channel names are kept for up to 60 days. That policy applies to the service.</p>
+<h3>Other cases</h3>
+<ul>
+  <li><strong>Sharing.</strong> A weekly report (name, minutes, piece names) or an invitation with your code goes only to the app you choose. The code is copied to the clipboard only when you tap "Copy the code". If the code field is empty when you tap "Follow", the app reads the clipboard to find a code there.</li>
+  <li><strong>Privacy policy link.</strong> It opens your browser.</li>
+  <li>Google Play handles the purchase of the app. The developer does not receive your payment card details.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Microphone:</strong> to hear when you play and to tune.</li>
+  <li><strong>Foreground service, microphone type:</strong> to keep counting a session with the screen off.</li>
+  <li><strong>Notifications:</strong> the notification shown during a session.</li>
+  <li><strong>Internet and network state:</strong> the teacher link.</li>
+  <li><strong>Keep awake (wake lock):</strong> so a session is not interrupted when the screen is off.</li>
+  <li><strong>Run after restart:</strong> to restore the background check of the teacher link. The microphone is never started automatically.</li>
+</ul>
+<h2>Retention and deletion</h2>
+<p>Data stays on the phone until you delete it. "Stop sharing" removes your code and the list of teachers; "Stop following" removes that student and the minutes received. Practice history and piece names are deleted by clearing the app's data or uninstalling the app. Minutes already received by a teacher stay on the teacher's phone until they stop following you or delete the app. Messages already at ntfy.sh expire under its rules. Reports you have shared are not affected.</p>
+<h2>Children</h2>
+<p>The app is not directed at children under 13. The developer collects no data from anyone. A parent or teacher who sets up the teacher link for a child decides who gets the code.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at the same address with a new effective date.</p>
+<h2>Contact</h2>
+<p>JenkinsLab, <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+</section>
+<hr>
+<section id="uk" lang="uk">
+<h1>Solo: Політика конфіденційності</h1>
+<p>Дата набрання чинності: 23 грудня 2026 р.<br>
+Розробник: JenkinsLab. Контакт: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
+<h2>Коротко</h2>
+<p>Solo рахує, скільки ти граєш на музичному інструменті. Звук із мікрофона аналізується на телефоні, не записується й нікуди не надсилається. Нічого не залишає телефон, доки ти не користуєшся посиланням для вчителя чи сам чимось не ділишся. Через посилання для вчителя твої хвилини, назви творів та ім'я передаються зашифрованими через публічний сервіс ntfy.sh. У Solo немає облікового запису, реклами й аналітики, розробник не має свого сервера й не отримує твоїх даних.</p>
+<h2>Мікрофон</h2>
+<p>Solo використовує мікрофон під час заняття (також з вимкненим екраном, з видимим сповіщенням і кнопкою «Стоп») і поки відкритий екран тюнера. Сигнал тримається в пам'яті лише стільки, щоб його перевірили модель розпізнавання звуків (YAMNet, працює на телефоні) та визначник висоти. Він не записується у файл і не передається мережею. Мова не розпізнається й не перетворюється на текст: розмова лише визначається як тип звуку, щоб її не рахувати. Мікрофон ловить також інших людей і звуки в кімнаті; вони аналізуються так само й викидаються.</p>
+<h2>Що зберігається на телефоні</h2>
+<ul>
+  <li>Налаштування, твоє ім'я, якщо ти його ввів, і назви доданих творів.</li>
+  <li>Історія занять (до 3000): час початку й кінця, день, пораховані секунди й твір.</li>
+  <li>Якщо користуєшся посиланням для вчителя: код, випадковий ідентифікатор телефона, імена вчителів, учні, за якими ти стежиш (код, ім'я, ідентифікатор), і отримані від них хвилини, ідентифікатори недавніх повідомлень та ще не надіслані повідомлення (відкидаються через 36 годин).</li>
+  <li>Тижневий звіт картинкою чи PDF, яким ти вирішив поділитися, у кеші застосунку.</li>
+</ul>
+<p>Ці дані лежать у приватному сховищі застосунку, хмарне резервне копіювання Android для нього вимкнене.</p>
+<h2>Що залишає телефон</h2>
+<h3>Посилання для вчителя (лише якщо ним користуєшся)</h3>
+<p>Доки ти не створиш код (учень) або не введеш його (вчитель чи батьки), нічого не надсилається. Після цього застосунок з'єднується через HTTPS із <strong>https://ntfy.sh</strong>, публічним сервісом повідомлень, яким розробник не керує.</p>
+<table>
+<tr><th>Повідомлення</th><th>Коли надсилається</th><th>Що в ньому</th></tr>
+<tr><td>Запит стежити (телефон учителя)</td><td>коли введено код, і повторно час від часу, доки учень не відповість</td><td>випадковий ідентифікатор телефона, ім'я вчителя, якщо введене</td></tr>
+<tr><td>Хвилини (телефон учня)</td><td>після кожного заняття, коли під'єднується вчитель (останні 28 днів) і коли учень змінює ім'я</td><td>випадковий ідентифікатор телефона, ім'я учня, якщо введене, і для кожного дня та твору: дата, назва твору, пораховані секунди й час, коли закінчилося останнє таке заняття</td></tr>
+<tr><td>Припинення</td><td>коли будь-хто припиняє ділитися чи стежити</td><td>випадковий ідентифікатор телефона, ім'я, якщо введене</td></tr>
+</table>
+<p>Телефон учня, на якому є код, надсилає хвилини після кожного заняття, навіть якщо код ще ніхто не ввів. Щоб отримувати повідомлення, застосунок запитує в ntfy.sh канал твого коду: поки він відкритий і приблизно кожні 15 хвилин у фоні (також після перезавантаження телефона).</p>
+<p>Жодне повідомлення не містить звуку, місцезнаходження, контактів чи облікового запису.</p>
+<p><strong>Шифрування.</strong> Вміст кожного повідомлення шифрується на телефоні алгоритмом AES-256-GCM. Ключ виводиться з коду, а сам код мережею не передається. Ні ntfy.sh, ні розробник вміст прочитати не можуть. Той, хто має твій код, може читати твої повідомлення й надсилати повідомлення в цей канал, тому давай його лише тим, кому довіряєш.</p>
+<p><strong>Що бачить ntfy.sh.</strong> Твою IP-адресу, час запиту, назву каналу (виведену з коду хешуванням), розмір кожного зашифрованого повідомлення, назву й версію застосунку. За політикою конфіденційності ntfy (https://docs.ntfy.sh/privacy/) повідомлення кешуються за замовчуванням 12 годин (резервні копії сервера зберігаються до 14 днів), а журнали сервера з IP-адресами й назвами каналів зберігаються до 60 днів. Щодо сервісу діє ця політика.</p>
+<h3>Інші випадки</h3>
+<ul>
+  <li><strong>Поширення.</strong> Тижневий звіт (ім'я, хвилини, назви творів) або запрошення з кодом потрапляє лише до вибраного тобою застосунку. Код копіюється в буфер обміну лише після натискання «Скопіювати код». Якщо поле коду порожнє, коли ти натискаєш «Стежити», застосунок читає буфер обміну, щоб знайти там код.</li>
+  <li><strong>Посилання на політику конфіденційності</strong> відкриває браузер.</li>
+  <li>Покупку застосунку обробляє Google Play. Розробник не отримує даних твоєї платіжної картки.</li>
+</ul>
+<h2>Дозволи</h2>
+<ul>
+  <li><strong>Мікрофон:</strong> чути, коли ти граєш, і настроювати інструмент.</li>
+  <li><strong>Служба переднього плану (мікрофон):</strong> рахувати заняття з вимкненим екраном.</li>
+  <li><strong>Сповіщення:</strong> сповіщення під час заняття.</li>
+  <li><strong>Інтернет і стан мережі:</strong> посилання для вчителя.</li>
+  <li><strong>Не засинати (wake lock):</strong> щоб заняття не переривалося з вимкненим екраном.</li>
+  <li><strong>Запуск після перезавантаження:</strong> відновити фонову перевірку посилання для вчителя. Мікрофон сам ніколи не вмикається.</li>
+</ul>
+<h2>Зберігання й видалення</h2>
+<p>Дані лежать на телефоні, доки ти їх не видалиш. «Припинити ділитися» прибирає твій код і список учителів; «Більше не стежити» прибирає учня й отримані хвилини. Історія занять і назви творів видаляються очищенням даних застосунку або його видаленням. Хвилини, які вже отримав учитель, лишаються на його телефоні, доки він не натисне «Більше не стежити» чи не видалить застосунок. Повідомлення, що вже на ntfy.sh, зникають за його правилами. Звітів, якими ти вже поділився, це не зачіпає.</p>
+<h2>Діти</h2>
+<p>Застосунок не орієнтований на дітей молодше 13 років. Розробник не збирає даних ні про кого. Хто з батьків чи вчителів налаштовує посилання для дитини, той і вирішує, кому дати код.</p>
+<h2>Зміни</h2>
+<p>Якщо політика зміниться, нову версію буде опубліковано за тією самою адресою з новою датою.</p>
+<h2>Контакт</h2>
+<p>JenkinsLab, <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+</section>
+</body>
+</html>
